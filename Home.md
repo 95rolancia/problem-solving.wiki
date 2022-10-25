@@ -1,1 +1,1 @@
-Welcome to the problem-solving wiki!
+- [Convention](https://github.com/95rolancia/problem-solving/wiki/Convention)
